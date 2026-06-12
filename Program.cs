@@ -21,6 +21,9 @@ builder.Services.AddHttpClient<OxylabsFetchService>();
 // NEW IMAGE SERVICE
 builder.Services.AddHttpClient<OpenAIImageService>();
 
+// PRODUCT CATALOG
+builder.Services.AddSingleton<ProductCatalogService>();
+
 // CORS POLICY
 builder.Services.AddCors(options =>
 {

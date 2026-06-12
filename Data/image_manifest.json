@@ -1,0 +1,366 @@
+{
+  "HX-Y17_BRN-WD.jpg": {
+    "folder": "HX-Y17",
+    "variant": "BRN-WD",
+    "white_url": "https://drive.google.com/file/d/1fGaGVOvogFO5l_I7AvJVs8zlG4N-vpqe/view?usp=sharing",
+    "file_id": "1fGaGVOvogFO5l_I7AvJVs8zlG4N-vpqe",
+    "local_path": "Data/Images/HX-Y17/BRN-WD.png"
+  },
+  "HX-Y17_TEA-WD.jpg": {
+    "folder": "HX-Y17",
+    "variant": "TEA-WD",
+    "white_url": "https://drive.google.com/file/d/1e8_S7VYISH-ibF4YdMCEJuwz-hp5txzc/view?usp=sharing",
+    "file_id": "1e8_S7VYISH-ibF4YdMCEJuwz-hp5txzc",
+    "local_path": "Data/Images/HX-Y17/TEA-WD.png"
+  },
+  "EO09_mixed.jpg": {
+    "folder": "EO09",
+    "variant": "mixed",
+    "white_url": "https://drive.google.com/file/d/1QvNGopPK4BakiWWJP-lUmHG9ZI0mV-CG/view?usp=sharing",
+    "file_id": "1QvNGopPK4BakiWWJP-lUmHG9ZI0mV-CG",
+    "local_path": "Data/Images/EO09/mixed.png"
+  },
+  "DB814_CLR.jpg": {
+    "folder": "DB814",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1MB4nySz8rnA6DAykRXaKgelOLcIJJ5a5/view?usp=sharing",
+    "file_id": "1MB4nySz8rnA6DAykRXaKgelOLcIJJ5a5",
+    "local_path": "Data/Images/DB814/CLR.png"
+  },
+  "DB814_BRN.jpg": {
+    "folder": "DB814",
+    "variant": "BRN",
+    "white_url": "https://drive.google.com/file/d/1PJuIXZcNI1oeDY0KTqA8EQDAESlVaPRv/view?usp=sharing",
+    "file_id": "1PJuIXZcNI1oeDY0KTqA8EQDAESlVaPRv",
+    "local_path": "Data/Images/DB814/BRN.png"
+  },
+  "DB814_colors.jpg": {
+    "folder": "DB814",
+    "variant": "colors",
+    "white_url": "https://drive.google.com/file/d/1Umd1moT9H1NowSec95NJnTylsiZlOSbv/view?usp=sharing",
+    "file_id": "1Umd1moT9H1NowSec95NJnTylsiZlOSbv",
+    "local_path": "Data/Images/DB814/colors.png"
+  },
+  "DB814_CLR_group.jpg": {
+    "folder": "DB814",
+    "variant": "CLR_group",
+    "white_url": "https://drive.google.com/file/d/13NvXZdeKga3wL7J3RRNq5Ob-bSlDA81M/view?usp=sharing",
+    "file_id": "13NvXZdeKga3wL7J3RRNq5Ob-bSlDA81M",
+    "local_path": "Data/Images/DB814/CLR_group.png"
+  },
+  "CB982_CLR_WD.jpg": {
+    "folder": "CB982",
+    "variant": "CLR_WD",
+    "white_url": "https://drive.google.com/file/d/12IaFVaHEVUfVVAEPZN-TY4indJKITYkF/view?usp=sharing",
+    "file_id": "12IaFVaHEVUfVVAEPZN-TY4indJKITYkF",
+    "local_path": "Data/Images/CB982/CLR_WD.png"
+  },
+  "CB982_FRS_WD.jpg": {
+    "folder": "CB982",
+    "variant": "FRS_WD",
+    "white_url": "https://drive.google.com/file/d/118zUt1ZEmlR5G3jqg3odD0X8Eb_0ndTw/view?usp=sharing",
+    "file_id": "118zUt1ZEmlR5G3jqg3odD0X8Eb_0ndTw",
+    "local_path": "Data/Images/CB982/FRS_WD.png"
+  },
+  "CB982_BRN_WD.jpg": {
+    "folder": "CB982",
+    "variant": "BRN_WD",
+    "white_url": "https://drive.google.com/file/d/1Y1ZhOnusB4JdGD80TmT7jck_nddbNPBt/view?usp=sharing",
+    "file_id": "1Y1ZhOnusB4JdGD80TmT7jck_nddbNPBt",
+    "local_path": "Data/Images/CB982/BRN_WD.png"
+  },
+  "SC809_CLR.jpg": {
+    "folder": "SC809",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1Cp8tSkFGuy5N5AbEhu1msxPhRJfwVs4G/view?usp=sharing",
+    "file_id": "1Cp8tSkFGuy5N5AbEhu1msxPhRJfwVs4G",
+    "local_path": "Data/Images/SC809/CLR.png"
+  },
+  "SQ821_group.jpg": {
+    "folder": "SQ821",
+    "variant": "group",
+    "white_url": "https://drive.google.com/file/d/1Q3wLpqU2gfOMtAd74dj0mr1Hkx2bURAs/view?usp=sharing",
+    "file_id": "1Q3wLpqU2gfOMtAd74dj0mr1Hkx2bURAs",
+    "local_path": "Data/Images/SQ821/group.png"
+  },
+  "WM706_CLR.jpg": {
+    "folder": "WM706",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1la3CXzUZI00MJG5Z1y-L7nSUOSZRy7vd/view?usp=sharing",
+    "file_id": "1la3CXzUZI00MJG5Z1y-L7nSUOSZRy7vd",
+    "local_path": "Data/Images/WM706/CLR.png"
+  },
+  "WM706_FRS.jpg": {
+    "folder": "WM706",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/1Ku1JStBQ9YkhJ7gVYxGucEA0nhtENsoO/view?usp=sharing",
+    "file_id": "1Ku1JStBQ9YkhJ7gVYxGucEA0nhtENsoO",
+    "local_path": "Data/Images/WM706/FRS.png"
+  },
+  "CRM804_GRN.jpg": {
+    "folder": "CRM804",
+    "variant": "GRN",
+    "white_url": "https://drive.google.com/file/d/16iwyJlCxOF0O05pY_ChnWkFOZ97ynwbk/view?usp=sharing",
+    "file_id": "16iwyJlCxOF0O05pY_ChnWkFOZ97ynwbk",
+    "local_path": "Data/Images/CRM804/GRN.png"
+  },
+  "CRM804_CLR.jpg": {
+    "folder": "CRM804",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1oovqyJ8tKwWfpCB21IStFAHxeKgHwlUl/view?usp=sharing",
+    "file_id": "1oovqyJ8tKwWfpCB21IStFAHxeKgHwlUl",
+    "local_path": "Data/Images/CRM804/CLR.png"
+  },
+  "WMS695_CLR.jpg": {
+    "folder": "WMS695",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1XaMR4gGhsSxEbc3wp7q0KBy6XacRnLHu/view?usp=sharing",
+    "file_id": "1XaMR4gGhsSxEbc3wp7q0KBy6XacRnLHu",
+    "local_path": "Data/Images/WMS695/CLR.png"
+  },
+  "WMS695_GRN.jpg": {
+    "folder": "WMS695",
+    "variant": "GRN",
+    "white_url": "https://drive.google.com/file/d/1JUP2l7B_m2ptkEz17Lng4tRfiFjZRqDK/view?usp=sharing",
+    "file_id": "1JUP2l7B_m2ptkEz17Lng4tRfiFjZRqDK",
+    "local_path": "Data/Images/WMS695/GRN.png"
+  },
+  "NMWL972_CLR.jpg": {
+    "folder": "NMWL972",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1roMVla0CGHt7rfelB_7YweQJaFd9Byvo/view?usp=sharing",
+    "file_id": "1roMVla0CGHt7rfelB_7YweQJaFd9Byvo",
+    "local_path": "Data/Images/NMWL972/CLR.png"
+  },
+  "NMWL972_FRS.jpg": {
+    "folder": "NMWL972",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/1H1s4wLCtG_13ttkwT7I1Ru_WNriITgBW/view?usp=sharing",
+    "file_id": "1H1s4wLCtG_13ttkwT7I1Ru_WNriITgBW",
+    "local_path": "Data/Images/NMWL972/FRS.png"
+  },
+  "PAG957_CLR.jpg": {
+    "folder": "PAG957",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1TbzbvPdVZgTCGUn33vjEoXVEUPORppqY/view?usp=sharing",
+    "file_id": "1TbzbvPdVZgTCGUn33vjEoXVEUPORppqY",
+    "local_path": "Data/Images/PAG957/CLR.png"
+  },
+  "PAG957_GRN.jpg": {
+    "folder": "PAG957",
+    "variant": "GRN",
+    "white_url": "https://drive.google.com/file/d/1KmSuWliFNZSyRW8llRAIzzaubVsFyd_l/view?usp=sharing",
+    "file_id": "1KmSuWliFNZSyRW8llRAIzzaubVsFyd_l",
+    "local_path": "Data/Images/PAG957/GRN.png"
+  },
+  "HXH68_CLR.jpg": {
+    "folder": "HXH68",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1hboAvYbvH9KsZ4HjvYMhkNu4qWZVrmWY/view?usp=sharing",
+    "file_id": "1hboAvYbvH9KsZ4HjvYMhkNu4qWZVrmWY",
+    "local_path": "Data/Images/HXH68/CLR.png"
+  },
+  "HXH68_FRS.jpg": {
+    "folder": "HXH68",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/1H5xBfG4NG-wLsC0E0KERRpqwSJu0vxsG/view?usp=sharing",
+    "file_id": "1H5xBfG4NG-wLsC0E0KERRpqwSJu0vxsG",
+    "local_path": "Data/Images/HXH68/FRS.png"
+  },
+  "HXH68_WD.jpg": {
+    "folder": "HXH68",
+    "variant": "WD",
+    "white_url": "https://drive.google.com/file/d/1Mo2I1vdsUVj6IhR_FhwSf5xAq19moaGY/view?usp=sharing",
+    "file_id": "1Mo2I1vdsUVj6IhR_FhwSf5xAq19moaGY",
+    "local_path": "Data/Images/HXH68/WD.png"
+  },
+  "CCG977.jpg": {
+    "folder": "CCG977",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/17Si4MksYzM4gwAasRTf-_SNx3fLV3uot/view?usp=sharing",
+    "file_id": "17Si4MksYzM4gwAasRTf-_SNx3fLV3uot",
+    "local_path": "Data/Images/CCG977/default.png"
+  },
+  "RDB980.jpg": {
+    "folder": "RDB980",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1liEv7gOy-Tjl2Sut3vGpTTrpzFdJies5/view?usp=sharing",
+    "file_id": "1liEv7gOy-Tjl2Sut3vGpTTrpzFdJies5",
+    "local_path": "Data/Images/RDB980/default.png"
+  },
+  "TSWM720.jpg": {
+    "folder": "TSWM720",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1LpRcrevW4yN_TBQ8KU1ypLJXPDfSFeV2/view?usp=sharing",
+    "file_id": "1LpRcrevW4yN_TBQ8KU1ypLJXPDfSFeV2",
+    "local_path": "Data/Images/TSWM720/default.png"
+  },
+  "MCR695_CLR.jpg": {
+    "folder": "MCR695",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1W3UNZv1o8gdHK4iUeF52gEX3zsKEx6bP/view?usp=sharing",
+    "file_id": "1W3UNZv1o8gdHK4iUeF52gEX3zsKEx6bP",
+    "local_path": "Data/Images/MCR695/CLR.png"
+  },
+  "MCR695_FRS.jpg": {
+    "folder": "MCR695",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/17g_eZKeyOSIZG5hGCVeGFZcaQMP-sX2P/view?usp=sharing",
+    "file_id": "17g_eZKeyOSIZG5hGCVeGFZcaQMP-sX2P",
+    "local_path": "Data/Images/MCR695/FRS.png"
+  },
+  "WDR990.jpg": {
+    "folder": "WDR990",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1DXyfIOU8EQXMADDz-9ivrvlEgCDdvRf8/view?usp=sharing",
+    "file_id": "1DXyfIOU8EQXMADDz-9ivrvlEgCDdvRf8",
+    "local_path": "Data/Images/WDR990/default.png"
+  },
+  "LNR989.jpg": {
+    "folder": "LNR989",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1FXuFrJuEfrrNhIsgHPU_XgIdP7BGQTBD/view?usp=sharing",
+    "file_id": "1FXuFrJuEfrrNhIsgHPU_XgIdP7BGQTBD",
+    "local_path": "Data/Images/LNR989/default.png"
+  },
+  "RBFS961_JAR.jpg": {
+    "folder": "RBFS961",
+    "variant": "JAR",
+    "white_url": "https://drive.google.com/file/d/1vVC42_DYfXFQpDTvAuk5tvh_6qxc7AJD/view?usp=sharing",
+    "file_id": "1vVC42_DYfXFQpDTvAuk5tvh_6qxc7AJD",
+    "local_path": "Data/Images/RBFS961/JAR.png"
+  },
+  "RBFS961_BTL.jpg": {
+    "folder": "RBFS961",
+    "variant": "BTL",
+    "white_url": "https://drive.google.com/file/d/13t6djan5cL1CDFYCG9fq3o_PqtU9x7EE/view?usp=sharing",
+    "file_id": "13t6djan5cL1CDFYCG9fq3o_PqtU9x7EE",
+    "local_path": "Data/Images/RBFS961/BTL.png"
+  },
+  "TSFC708_CLR.jpg": {
+    "folder": "TSFC708",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1Wg2lSTy0n8_qoi2qiltrVOM7SLOg_bEn/view?usp=sharing",
+    "file_id": "1Wg2lSTy0n8_qoi2qiltrVOM7SLOg_bEn",
+    "local_path": "Data/Images/TSFC708/CLR.png"
+  },
+  "TSFC708_FRS.jpg": {
+    "folder": "TSFC708",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/1coXAn6bLsCeiT3V7wJhvwwX1PeG_UjVs/view?usp=sharing",
+    "file_id": "1coXAn6bLsCeiT3V7wJhvwwX1PeG_UjVs",
+    "local_path": "Data/Images/TSFC708/FRS.png"
+  },
+  "ORL695_BRN.jpg": {
+    "folder": "ORL695",
+    "variant": "BRN",
+    "white_url": "https://drive.google.com/file/d/1uD8uHvwq0qizy-uw1d3WFlqEK36jypX8/view?usp=sharing",
+    "file_id": "1uD8uHvwq0qizy-uw1d3WFlqEK36jypX8",
+    "local_path": "Data/Images/ORL695/BRN.png"
+  },
+  "TCY689_FRS.jpg": {
+    "folder": "TCY689",
+    "variant": "FRS",
+    "white_url": "https://drive.google.com/file/d/179zpVkKpYKLiezsTygLp0YUHRs27_Tf4/view?usp=sharing",
+    "file_id": "179zpVkKpYKLiezsTygLp0YUHRs27_Tf4",
+    "local_path": "Data/Images/TCY689/FRS.png"
+  },
+  "TCY689_CLR.jpg": {
+    "folder": "TCY689",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1Y5wyuR51qZd4Zpc-2GB7UHfURQBBFFSu/view?usp=sharing",
+    "file_id": "1Y5wyuR51qZd4Zpc-2GB7UHfURQBBFFSu",
+    "local_path": "Data/Images/TCY689/CLR.png"
+  },
+  "TCY689_BRN.jpg": {
+    "folder": "TCY689",
+    "variant": "BRN",
+    "white_url": "https://drive.google.com/file/d/1k0i34yoWidCWAy3J72XUb5AzpLGBk6tj/view?usp=sharing",
+    "file_id": "1k0i34yoWidCWAy3J72XUb5AzpLGBk6tj",
+    "local_path": "Data/Images/TCY689/BRN.png"
+  },
+  "RDB976.jpg": {
+    "folder": "RDB976",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1w6-iScMgGnPgUhf3re5sk09APfpbOKSO/view?usp=sharing",
+    "file_id": "1w6-iScMgGnPgUhf3re5sk09APfpbOKSO",
+    "local_path": "Data/Images/RDB976/default.png"
+  },
+  "CFSS693_CLR.jpg": {
+    "folder": "CFSS693",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1KXaQ4UhtOuz7lxQ-Dvk1GTt5NFEzicFV/view?usp=sharing",
+    "file_id": "1KXaQ4UhtOuz7lxQ-Dvk1GTt5NFEzicFV",
+    "local_path": "Data/Images/CFSS693/CLR.png"
+  },
+  "CFSS693_GRN.jpg": {
+    "folder": "CFSS693",
+    "variant": "GRN",
+    "white_url": "https://drive.google.com/file/d/1CaAnhxLn0FSbAdWFWC9VG2elUjnpaHAx/view?usp=sharing",
+    "file_id": "1CaAnhxLn0FSbAdWFWC9VG2elUjnpaHAx",
+    "local_path": "Data/Images/CFSS693/GRN.png"
+  },
+  "SRD706.jpg": {
+    "folder": "SRD706",
+    "variant": "default",
+    "white_url": "https://drive.google.com/file/d/1dWaMUeeeGwxSB7i3tbdeV8oQER-KzfvI/view?usp=sharing",
+    "file_id": "1dWaMUeeeGwxSB7i3tbdeV8oQER-KzfvI",
+    "local_path": "Data/Images/SRD706/default.png"
+  },
+  "MIX718_CRM.jpg": {
+    "folder": "MIX718",
+    "variant": "CRM",
+    "white_url": "https://drive.google.com/file/d/17FRE64gMbJE26KH2sifJRFew0g--YKNQ/view?usp=sharing",
+    "file_id": "17FRE64gMbJE26KH2sifJRFew0g--YKNQ",
+    "local_path": "Data/Images/MIX718/CRM.png"
+  },
+  "MIX718_SPR.jpg": {
+    "folder": "MIX718",
+    "variant": "SPR",
+    "white_url": "https://drive.google.com/file/d/1raOWHcIov5CICx1JIKaKmRVbt1dFiDpA/view?usp=sharing",
+    "file_id": "1raOWHcIov5CICx1JIKaKmRVbt1dFiDpA",
+    "local_path": "Data/Images/MIX718/SPR.png"
+  },
+  "VPT988_CRM.jpg": {
+    "folder": "VPT988",
+    "variant": "CRM",
+    "white_url": "https://drive.google.com/file/d/1CnZh_ecDZBe2PIFfzfB3axAkvA-vk_TR/view?usp=sharing",
+    "file_id": "1CnZh_ecDZBe2PIFfzfB3axAkvA-vk_TR",
+    "local_path": "Data/Images/VPT988/CRM.png"
+  },
+  "VPT988_BTL.jpg": {
+    "folder": "VPT988",
+    "variant": "BTL",
+    "white_url": "https://drive.google.com/file/d/1GM5vRmBy6negC-5mCBYcT12mMv6TzMA8/view?usp=sharing",
+    "file_id": "1GM5vRmBy6negC-5mCBYcT12mMv6TzMA8",
+    "local_path": "Data/Images/VPT988/BTL.png"
+  },
+  "HX-EOB1-AMB.jpg": {
+    "folder": "HX-EOB1",
+    "variant": "AMB",
+    "white_url": "https://drive.google.com/file/d/13PrUciPGbRLVlh2KPNogVrzWtcnN_YsB/view?usp=sharing",
+    "file_id": "13PrUciPGbRLVlh2KPNogVrzWtcnN_YsB",
+    "local_path": "Data/Images/HX-EOB1/AMB.png"
+  },
+  "HX-EOB1-CLR.jpg": {
+    "folder": "HX-EOB1",
+    "variant": "CLR",
+    "white_url": "https://drive.google.com/file/d/1ahs73CNVpG6BYtIQL72iFowVWXCL2RW7/view?usp=sharing",
+    "file_id": "1ahs73CNVpG6BYtIQL72iFowVWXCL2RW7",
+    "local_path": "Data/Images/HX-EOB1/CLR.png"
+  },
+  "HX-EOB1-FST.jpg": {
+    "folder": "HX-EOB1",
+    "variant": "FST",
+    "white_url": "https://drive.google.com/file/d/1ynbJrNzwN98e7_mQilvJDvnVovXt90eM/view?usp=sharing",
+    "file_id": "1ynbJrNzwN98e7_mQilvJDvnVovXt90eM",
+    "local_path": "Data/Images/HX-EOB1/FST.png"
+  },
+  "HX-EOB2-AMB.jpg": {
+    "folder": "HX-EOB2",
+    "variant": "AMB",
+    "white_url": "https://drive.google.com/file/d/1TcAGcYfotMACNhF69TisZ_ggWxGZa5iL/view?usp=sharing",
+    "file_id": "1TcAGcYfotMACNhF69TisZ_ggWxGZa5iL",
+    "local_path": "Data/Images/HX-EOB2/AMB.png"
+  }
+}

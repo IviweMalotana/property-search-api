@@ -15,6 +15,7 @@ namespace PropertySearchAPI.Controllers
         private readonly Property24ScraperService _scraper;
         private readonly OxylabsFetchService _fetch;
         private readonly OpenAIImageService _images;
+        private readonly ProductCatalogService _catalog;
         private readonly IConfiguration _config;
 
         public PropertyController(
@@ -24,6 +25,7 @@ namespace PropertySearchAPI.Controllers
             Property24ScraperService scraper,
             OxylabsFetchService fetch,
             OpenAIImageService images,
+            ProductCatalogService catalog,
             IConfiguration config)
         {
             _search = search;
@@ -32,7 +34,64 @@ namespace PropertySearchAPI.Controllers
             _scraper = scraper;
             _fetch = fetch;
             _images = images;
+            _catalog = catalog;
             _config = config;
+        }
+
+        // ------------------------------------------------
+        // PRODUCT CATALOG
+        // ------------------------------------------------
+
+        [HttpGet("products")]
+        public IActionResult GetProducts(
+            string? type = null,
+            string? family = null,
+            string? color = null)
+        {
+            var products = _catalog.GetAll();
+
+            if (!string.IsNullOrEmpty(type))
+                products = products.Where(p =>
+                    p.ProductType.Contains(type, StringComparison.OrdinalIgnoreCase)).ToList();
+
+            if (!string.IsNullOrEmpty(family))
+                products = products.Where(p =>
+                    string.Equals(p.ImageFolder, family, StringComparison.OrdinalIgnoreCase)).ToList();
+
+            if (!string.IsNullOrEmpty(color))
+                products = products.Where(p =>
+                    p.BaseBodyColor.Contains(color, StringComparison.OrdinalIgnoreCase)).ToList();
+
+            return Ok(new
+            {
+                total = products.Count,
+                products
+            });
+        }
+
+        [HttpGet("products/{sku}")]
+        public IActionResult GetProduct(string sku)
+        {
+            var product = _catalog.GetBySku(sku);
+            if (product == null)
+                return NotFound(new { error = $"SKU '{sku}' not found" });
+            return Ok(product);
+        }
+
+        [HttpGet("product-families")]
+        public IActionResult GetProductFamilies()
+        {
+            var families = _catalog.GetFamilies();
+            return Ok(new { total = families.Count, families });
+        }
+
+        [HttpGet("product-families/{family}")]
+        public IActionResult GetProductFamily(string family)
+        {
+            var products = _catalog.GetByFamily(family);
+            if (!products.Any())
+                return NotFound(new { error = $"Family '{family}' not found" });
+            return Ok(new { family, total = products.Count, products });
         }
 
         // ------------------------------------------------
